@@ -1,0 +1,1 @@
+{"attachments":[],"errors":[{"message":"beforeEach hook failed: Error: Unexpected browserName \"[object Object]\", must be one of \"chromium\", \"firefox\" or \"webkit\"","trace":"Error: Unexpected browserName \"[object Object]\", must be one of \"chromium\", \"firefox\" or \"webkit\"","status":"broken","timestamp":1797935319580}]}
